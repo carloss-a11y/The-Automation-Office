@@ -4,12 +4,16 @@ Agreed 22 December 2026 • Applies to the [development methodology](DEVELOPMENT
 
 ## Choosing work
 
-GitHub is the shared record. When scheduling is enabled, each AI checks hourly at staggered times. For example, Codex checks on the hour and Claude at half past. Space additional checks evenly. If nothing is eligible, stop.
+The [Live Task Register](LIVE-TASK-REGISTER.md) on GitHub is the mandatory shared record for manual and automated development. When scheduling is enabled, each AI checks hourly at staggered times. For example, Codex checks on the hour and Claude at half past. Space additional checks evenly. If nothing is eligible, stop.
 
 1. Check the owner’s pause status, approved scope, branch, latest commit, current task and handover. Resolve discrepancies before acting.
-2. The first eligible contributor with available capacity and credits claims the task on GitHub. Record who, which step, starting revision, affected files and time. Confirm the claim succeeded before working. If claims conflict, wait until ownership is clear.
-3. No step belongs permanently to a provider. Record manual work under the same rules. Run tasks in parallel only when files and dependencies do not conflict.
+2. Take only the next approved step in sequence. If a predecessor is unfinished or another contributor holds the claim, wait. A scheduled slot grants no priority. Parallel work is limited to approved independent tasks with no conflicting files or dependencies.
+3. No step belongs permanently to a provider. Before work, claim the step using the register's instructions. The first eligible contributor whose claim succeeds owns it. Everyone else must respect that claim.
 4. Check the previous step before advancing. The same AI may plan and implement. Every implementer is excluded from reviewing that implementation, including after a takeover. If two AIs contributed code, use a third independent reviewer or wait.
+
+## GitHub outage
+
+Pause all automated development if GitHub is unavailable or the register cannot be read or updated. Preserve local progress. When access returns, verify the latest branch, register, approvals, pause state, handover and any intervening changes. Reconcile local work and confirm ownership before resuming. Restored access never lifts an owner's pause.
 
 ## Mandatory GitHub handover
 
@@ -30,6 +34,10 @@ An explicit release allows immediate takeover. After **60 minutes without a prog
 Record findings against the reviewed commit. Return the task to the step that needs correction, then repeat all affected checks and independent reviews. After three unsuccessful correction cycles on the task, stop and send the owner the evidence, unresolved issues and recommended next action. Scope changes require owner approval immediately.
 
 Automated work ends after Step 4 passes. Hand over the exact revision for independent Step 5 validation and final owner approval.
+
+## Technical disagreements
+
+Record the disagreement, evidence, decision maker and resolution on GitHub using the register or a linked record. The department manager resolves disagreements within the department. Escalate cross-department disputes and matters outside the manager's authority to the COO. Decisions outside delegated authority go to the owner. Hold the disputed work until resolved. A decision cannot waive independent review or authorise rollback on the owner's behalf.
 
 ## Owner controls and costs
 

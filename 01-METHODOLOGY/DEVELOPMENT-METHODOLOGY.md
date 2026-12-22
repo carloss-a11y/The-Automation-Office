@@ -2,6 +2,8 @@
 
 Agreed 22 December 2026 • Software development only
 
+Follow the owner's agreed sequence in the [Live Task Register](LIVE-TASK-REGISTER.md). Only the owner can change priorities. Never skip a step. Log unrelated findings for later consideration. If a blocker prevents progress, stop the affected work, record the blocker and escalate it.
+
 ## 1. Requirements and design discussion
 
 Discuss one subject at a time. Agree intended behaviour, examples, exclusions, permissions, privacy, risks and measurable acceptance criteria. Record unresolved questions separately. A partial decision approves only the stated part.
@@ -23,6 +25,10 @@ A reviewer independent of the implementation checks the actual changes against t
 ## 5. Independent validation and owner approval
 
 Automated progression stops after a satisfactory Step 4. An independent validator must verify the reviewed revision in the intended environment where applicable. Record actual results and outstanding limitations. Sterling’s delivery practice separates development evidence, preflight, owner-controlled publication and post-publication checks. A successful review does not itself authorise a release. For documentation, verify the saved revision, links and completeness. Record the owner’s final approval against the validated revision before closure or deployment. If the owner is unavailable, wait. Record publication and post-publication verification separately.
+
+## Rollback decisions
+
+If a failure raises the possibility of rollback, stop affected work and preserve the evidence. Send the owner a report describing the failure, affected revision, impact, options, risks and recommendation. Record the decision in the register. Only the owner can authorise rollback. Wait for explicit approval of the target revision and scope before restoring anything. Neither a recovery plan nor a manager or COO decision grants that permission. Verify the outcome and record it before resuming under the applicable approvals.
 
 ## Approval and sources
 
