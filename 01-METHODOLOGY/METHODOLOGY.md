@@ -30,4 +30,4 @@ Verify the reviewed revision in the intended environment where applicable. Recor
 
 The owner controls stage transitions. An explicit instruction to proceed with a named stage is sufficient for that scope. Avoid repeated requests for the same permission.
 
-Adapted from AURA’s AGENTS.md and docs/AURA-DELIVERY-AND-VALIDATION.md (Development Standard v3.0), with Sterling scope and sign-off examples. Project-specific deployment commands are excluded. See [Command Centre](../00-COMMAND-CENTRE/COMMAND-CENTRE.md) for coordination.
+Adapted from AURA’s AGENTS.md and docs/AURA-DELIVERY-AND-VALIDATION.md (Development Standard v3.0), with Sterling scope and sign-off examples. Project-specific deployment commands are excluded. See [COO](../00-COO/COO.md) for coordination.
