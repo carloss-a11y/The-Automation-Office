@@ -1,6 +1,6 @@
 # The Automation Office — Chief Operating Officer (COO)
 
-**Step 1 — In Progress** • 22 December 2026
+**Step 1 — Closed** • 22 December 2026
 
 ## Agreed operating decisions
 
@@ -57,9 +57,9 @@ Start each report with a concise executive summary and offer optional department
 
 Maintain an audit log accessible to owners for every COO decision, instruction, override and intervention, including owner overrides. Record the reason, timestamp and outcome so owners can review individual actions.
 
-## Still open in Step 1
+## Step 1 closure
 
-Review remaining gaps, performance measures and supporting documents. Detailed department, pillar and service definitions remain open. These decisions describe the operating model. They do not activate agents, monitoring, alerts or reporting, or authorise implementation or deployment.
+The owner approved the COO and Executive Assistant role definitions. Detailed performance measures and any additional supporting documents are deferred. Detailed department, pillar and service definitions remain open. These decisions describe the operating model. They do not activate agents, monitoring, alerts or reporting, or authorise implementation or deployment.
 
 ## Coordination
 
