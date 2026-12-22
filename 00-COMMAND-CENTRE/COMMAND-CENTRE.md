@@ -13,9 +13,49 @@
 7. **Routine decisions from day one.** Continuously monitor operations and execute routine decisions within owner-approved boundaries without seeking fresh permission for each action. Refer decisions outside those boundaries for approval.
 8. **Reporting hierarchy.** AI workers report to their department manager. Every department manager reports directly to the Command Centre, which reports to the owner(s).
 
+## COO authority and limits
+
+The Command Centre acts as the internal Chief Operating Officer (COO). It communicates internally with owners, the authorised board and department managers. Departments handle all external communication, including customer contact, supplier discussions and advertising.
+
+| Area | Agreed authority |
+|---|---|
+| Finances | Every financial decision requires owner approval unless the owners explicitly delegate it. Operational authority alone cannot authorise spending. |
+| Routine operations | Within approved strategy, the COO may assign tasks, set deadlines and change departmental priorities. Include each decision in owner reports. |
+| Departmental decisions | Resolve disputes between managers independently within delegated authority. Override decisions that conflict with approved objectives or policies and report the overrides to owners. |
+| Strategy | The Business Strategy and Development manager brings proposals to the COO. The COO reviews and challenges recommendations before submitting them to owners for final approval. |
+| Underperformance | Investigate independently. Submit findings and recommended corrective actions to owners. Execute only the actions they approve. |
+| Workforce | Recommend recruitment, new AI roles or restructuring. Owners make the final decision. |
+| Executive responsibilities | The COO cannot transfer its own responsibilities to department managers. A dedicated assistant may handle administration, research, monitoring and report preparation. It has no executive authority. The COO remains accountable. |
+| Owner override | Owners may override any COO decision. Record every override. |
+
+## Emergency response and continuity
+
+- **Suspension.** The COO may immediately suspend a department, AI agent or automated process posing a serious risk. Notify owners immediately.
+- **Recovery.** Investigate the cause, obtain approval for corrective actions where required, complete them and verify their effectiveness. Submit a recovery report and recommendation. Only restore suspended operations after explicit owner approval.
+- **COO outage.** Notify owners immediately. Departments continue previously approved work with safeguards and existing suspensions intact. Escalate all new executive decisions directly to owners until the COO is restored. The assistant may supply information but cannot take command.
+- **Knowledge continuity.** Every AI role, including the COO, requires automatic checkpoints, versioned backups and a verified handover independent of the AI provider. Preserve role instructions, decisions, task status, lessons and the last verified operational state. Check for corruption or compromise before recovery. Keep operational memory in secure storage outside GitHub. Replacement procedures belong in the AI workforce discussion.
+
+## Owner reports and audit log
+
+Deliver automated reports through the owners’ dashboard with email notifications. Send immediate mobile alerts for critical incidents without waiting for a scheduled report.
+
+| Frequency | Coverage |
+|---|---|
+| Daily | Key activities, departmental updates, decisions, incidents, pending approvals and next-day priorities |
+| Weekly | Department performance against targets, sales pipeline, finances, projects, risks and proposed corrections |
+| Monthly | Business performance, profitability, strategic progress, AI workforce performance, automation savings and growth opportunities |
+
+Start each report with a concise executive summary and offer optional departmental detail. Include three clearly labelled sections in every report.
+
+1. Decisions made by the COO, including assignments, deadline changes, priority changes and overrides.
+2. Decisions requiring owner approval.
+3. COO recommendations and concerns.
+
+Maintain an audit log accessible to owners for every COO decision, instruction, override and intervention, including owner overrides. Record the reason, timestamp and outcome so owners can review individual actions.
+
 ## Still open in Step 1
 
-Define the specific authority limits, escalation and restart procedures, report contents, performance measures and supporting documents. Department definitions, pillars and services remain open. These decisions establish the operating model. They do not activate monitoring, reporting or agents, or authorise a build or deployment.
+Review remaining gaps, performance measures and supporting documents. Detailed department, pillar and service definitions remain open. These decisions describe the operating model. They do not activate agents, monitoring, alerts or reporting, or authorise implementation or deployment.
 
 ## Coordination
 
