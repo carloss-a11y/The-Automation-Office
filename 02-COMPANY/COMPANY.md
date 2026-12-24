@@ -27,3 +27,9 @@ We agree what work we’ll deliver, how to measure results and which decisions s
 - **People first.** We start by helping employees build skills and spend less time on repetitive work. Where full automation suits the client’s needs, we keep appropriate human oversight.
 - **Education.** We train client teams and aim to support the next generation of AI talent through mentoring and partnerships with schools and colleges.
 - **Technology independence.** We choose or build what best suits each client, independently of any single AI provider.
+
+## Community impact
+
+Across all departments, we design our offer around [services, tools, education and community](../06-SERVICES/README.md). Each service should create opportunities for local people as well as delivering results for clients.
+
+The Automation Office Community Fund will use a share of company profits for training, placements and local charitable initiatives. The percentage remains open. [Existing departments manage the fund](../04-DEPARTMENTS/README.md) under COO oversight. Every expenditure requires explicit owner approval.
