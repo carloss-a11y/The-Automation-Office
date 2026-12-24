@@ -1,5 +1,8 @@
-# The-Automation-Office
-The Automation Office Business Strategy Operations and Development
+# The Automation Office
+
+**Your outsourced AI department**
+
+[Managed AI Services](06-SERVICES/README.md) are central to our [business model](02-COMPANY/COMPANY.md). We build and run services on behalf of clients and take responsibility for delivering the agreed results. Clients can choose one managed service or a full outsourced AI department.
 
 ## How we document the business
 

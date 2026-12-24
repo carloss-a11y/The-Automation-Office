@@ -2,7 +2,7 @@
 
 **Your outsourced AI department**
 
-> **Foundational draft · 22 December 2026**
+> **Foundational draft · 24 December 2026**
 >
 > This document is intentionally incomplete. We’re still in the early stages, so it records what we’ve agreed so far. Our vision and direction may change as we learn from clients and gain practical experience.
 
@@ -14,7 +14,15 @@ We work across the UK with a strong local presence. We welcome individuals, star
 
 We help clients adopt AI confidently and affordably. We identify opportunities, put solutions in place and manage them over time. Our aim is to help people work more efficiently and improve business profitability.
 
+## Managed AI Services
+
+We build and run AI-powered services that carry out business functions for clients. Clients can choose [one managed service](../06-SERVICES/README.md) or rely on us as their outsourced AI department.
+
+We agree what work we’ll deliver, how to measure results and which decisions stay with the client. We operate, monitor, maintain and improve the service. We take responsibility for the agreed outcomes, report actual performance and follow problems through to resolution.
+
 ## How we work
+
+- **Test in practice.** Where practical, we use our own operations to test and demonstrate a service before offering it to clients.
 
 - **People first.** We start by helping employees build skills and spend less time on repetitive work. Where full automation suits the client’s needs, we keep appropriate human oversight.
 - **Education.** We train client teams and aim to support the next generation of AI talent through mentoring and partnerships with schools and colleges.

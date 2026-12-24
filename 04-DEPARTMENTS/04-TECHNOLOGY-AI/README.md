@@ -1,7 +1,7 @@
 # Technology & AI
 
-Designs, builds, integrates and maintains software and AI automations for clients and our own teams. Tests new tools against practical needs.
+Designs, builds and integrates systems for clients and our teams. Monitors live services, detects and fixes faults proactively, maintains integrations and tests improvements.
 
-**Example** — Build and test a booking assistant, then share the test results with Operations & Quality for delivery checks.
+**Example** — Detect failed booking confirmations, fix the integration and verify that affected bookings have been reconciled.
 
 [All departments](../README.md) · [Reporting lines](../../03-ORGANISATION/ORGANISATION-STRUCTURE.md)
