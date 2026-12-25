@@ -17,6 +17,8 @@
 
 ## Search and reputation
 
-Marketing owns search engine optimisation (SEO) and answer engine optimisation (AEO). Apply the [seven website principles](../../14-WEBSITE/README.md) internally first. Compare how search engines and AI assistants describe us and competitors using a consistent set of customer questions. Record the date, platform, mentions, citations and inaccuracies.
+Marketing owns search engine optimisation (SEO), answer engine optimisation (AEO) and generative engine optimisation (GEO). Apply the [seven website principles](../../14-WEBSITE/README.md) internally first. Compare how search engines and AI assistants describe us and competitors using a consistent set of customer questions. Record the date, platform, mentions, citations and inaccuracies.
+
+Coordinate with Technology & AI on structured data, agent accessibility and discovery experiments under the website technical requirements. Track AI referral attribution where measurable; retain conventional SEO and avoid guarantees of AI recommendations.
 
 Review visibility alongside qualified enquiries and conversions. Use the evidence to improve our own site before offering AEO through [Managed Marketing Services](../../06-SERVICES/README.md). Follow the [sales and publication rules](README.md) throughout.
