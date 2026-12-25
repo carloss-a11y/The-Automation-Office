@@ -21,3 +21,7 @@ Owner-approved direction — 25 December 2026. Design for humans, traditional se
 - Validate these capabilities on our own website before offering them commercially. Include these requirements in website architecture and acceptance tests; detailed implementation remains subject to planning and approval.
 
 All public content follows the [owner approval process](../04-DEPARTMENTS/02-SALES-MARKETING/README.md). No automatic publishing.
+
+## Public pillar and service explanations
+
+Owner-approved requirement — 25 December 2026. Present all eight pillars explicitly on the website and link each to relevant customer services. Explain in plain English what we deliver, how it works, what is included, ongoing operational responsibility, customer benefits, limitations and approved prices or ranges. Show meaningful differences from conventional project-only agencies and other managed providers using verified, like-for-like evidence. Explain total cost of ownership, including maintenance and support, where measurable. Affordability is a design objective, not a guarantee: do not claim a fraction of competitor prices or superior outcomes until supported by comparable evidence. Carry these requirements into service catalogue design, website acceptance tests and both business simulation gates. Public content requires owner approval.
