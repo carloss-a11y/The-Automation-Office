@@ -1,5 +1,7 @@
 # Sales & Marketing
 
+The [Universal Department Framework](../UNIVERSAL-DEPARTMENT-FRAMEWORK.md) applies to this department.
+
 Promotes our services through campaigns, advertising and social media. Qualifies enquiries and develops proposals for prospective clients.
 
 One manager oversees two specialist teams. See the [sales and marketing strategy](SALES-AND-MARKETING-STRATEGY.md).

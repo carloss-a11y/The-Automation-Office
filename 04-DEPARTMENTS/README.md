@@ -1,7 +1,8 @@
 # The Automation Office — Departments
 
-**Working draft · 24 December 2026**  
-Each department has one AI manager reporting to the COO. Managers assign work, check results and report on performance. Workers carry out the tasks.
+**Working draft · 25 December 2026**
+
+All eight departments follow the [Universal Department Framework](UNIVERSAL-DEPARTMENT-FRAMEWORK.md). Each department page covers its own responsibilities and exceptions.
 
 | Department | What it does |
 | --- | --- |
@@ -17,9 +18,3 @@ Each department has one AI manager reporting to the COO. Managers assign work, c
 ## Community Fund responsibilities
 
 People & Education coordinates training, placements and local initiatives. Finance & Administration manages the [fund](../02-COMPANY/COMPANY.md) and reports its finances. Sales & Marketing communicates verified impact. The COO oversees the fund and makes recommendations to the owner, who approves all spending.
-
-## Working together
-
-Managers coordinate directly under [COO oversight](../00-COO/COO.md). Workers can share authorised information across teams. Requests for work or changes in responsibility go through the respective managers. See the [organisation structure](../03-ORGANISATION/ORGANISATION-STRUCTURE.md) for reporting lines and cover arrangements.
-
-The examples in each folder illustrate responsibilities. Detailed workflows and permissions remain open for discussion.

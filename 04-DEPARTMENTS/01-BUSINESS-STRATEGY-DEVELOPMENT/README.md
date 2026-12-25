@@ -1,5 +1,7 @@
 # Business Strategy & Development
 
+The [Universal Department Framework](../UNIVERSAL-DEPARTMENT-FRAMEWORK.md) applies to this department.
+
 Researches markets, partnerships and growth opportunities, including work clients already outsource that we could manage. Presents recommendations to the COO for owner decisions.
 
 **Example** — Assess what retailers pay for outsourced reception, where calls go unanswered and whether we could provide better coverage. Sales & Marketing handles individual leads.
