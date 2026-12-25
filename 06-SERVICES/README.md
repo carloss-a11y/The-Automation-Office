@@ -20,9 +20,11 @@ These examples guide service design. Before launch, agree the work covered, meas
 
 ## Managed Marketing Services
 
-Combine approved campaigns, website optimisation, traditional SEO and online reputation management. Include answer engine optimisation (AEO) within this service after testing it on our own business and demonstrating results.
+Combine approved campaigns, website optimisation, traditional SEO and online reputation management. Include answer engine optimisation (AEO), generative engine optimisation (GEO) and AI-ready website optimisation within this service after testing it on our own business and demonstrating results.
 
 Apply the [seven website principles](../14-WEBSITE/README.md) to the client’s business. Audit search visibility, check AI answers against verified facts, compare competitors and recommend corrections. Report monthly on mentions, citations, qualified enquiries and conversions. Never promise a ranking or recommendation.
+
+The future AI-ready website service should cover verified knowledge, structured data, conventional SEO, agent-accessible information and booking where appropriate, and measurable AI visibility. Technology & AI supports technical delivery; Marketing owns visibility strategy. Validate internally before commercial launch. Carry this scope into the relevant pillar definitions and service packages; pricing and technical design remain open.
 
 Follow the [owner approval process](../04-DEPARTMENTS/02-SALES-MARKETING/README.md) and any agreed client approvals before publishing.
 
