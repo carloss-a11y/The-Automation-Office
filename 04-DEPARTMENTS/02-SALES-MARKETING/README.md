@@ -4,6 +4,16 @@ Promotes our services through campaigns, advertising and social media. Qualifies
 
 One manager oversees two specialist teams. See the [sales and marketing strategy](SALES-AND-MARKETING-STRATEGY.md).
 
+## Initial AI roles
+
+| Team | Role | Responsibility |
+| --- | --- | --- |
+| Both | Department Manager | Assigns tasks, reviews work, coordinates approvals and reports to the COO. |
+| Sales | Sales Representative | Handles outreach, enquiries, demonstrations and personalised proposals. |
+| Sales | Lead Research Analyst | Researches and qualifies prospects and identifies relevant automation opportunities. |
+| Marketing | Content & Social Media Specialist | Prepares content, social media campaigns and advertising, and coordinates SALT activities. |
+| Marketing | SEO & AEO Specialist | Optimises the website and monitors visibility in search and AI answers, plus online reputation. |
+
 ## Sales authority
 
 Research prospects and identify relevant automation opportunities before contact. Personalised direct outreach may run automatically only within approved campaigns, after compliance checks and within daily contact limits.
