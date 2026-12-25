@@ -10,4 +10,14 @@ Design for people and make accurate information easy for search engines and AI a
 6. **Credibility.** Support claims with verified results, authorised case studies and relevant independent coverage through SALT.
 7. **Structured information.** Use descriptive headings, accessible text and clear service pages. Keep any structured data consistent with visible content.
 
+## AI-ready website technical requirements
+
+Owner-approved direction — 25 December 2026. Design for humans, traditional search engines and AI agents.
+
+- Implement appropriate Schema.org structured data consistent with visible, verified content; maintain accessible HTML, crawlability, sitemaps and conventional SEO.
+- Evaluate agent-accessible APIs for approved public service information, pricing, availability and booking requests. Define authentication where required, rate limits, privacy, explicit confirmation and audit trails before enabling actions.
+- Evaluate emerging discovery conventions such as llms.txt experimentally; do not assume adoption or ranking benefits.
+- Measure AI referrals, mentions, citations, enquiries and conversions where attribution is possible; record limitations.
+- Validate these capabilities on our own website before offering them commercially. Include these requirements in website architecture and acceptance tests; detailed implementation remains subject to planning and approval.
+
 All public content follows the [owner approval process](../04-DEPARTMENTS/02-SALES-MARKETING/README.md). No automatic publishing.
