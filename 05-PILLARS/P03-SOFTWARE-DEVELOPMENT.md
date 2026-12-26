@@ -33,7 +33,7 @@ Technology & AI leads development and technical documentation; Client Services a
 
 ## Product opportunities and community links
 
-Where multiple customers share a need, consider a configurable subscription product rather than repeated bespoke builds. P03 develops technology; P07 evaluates commercial viability and partnerships, subject to owner approval. P05 education and P06 community programmes may use suitable supervised projects and workshops, with appropriate safeguarding and confidentiality. The Community Fund is supported by an agreed share of profits, percentage to be set during financial planning; expenditure requires owner approval. Plan an annual impact report under P06.
+Where multiple customers share a need, consider a configurable subscription product rather than repeated bespoke builds. P03 develops technology; P07 evaluates commercial viability and partnerships, subject to owner approval. P05 education and P06 community programmes may use suitable supervised projects and workshops, with appropriate safeguarding and confidentiality. The Community Fund follows [P06](P06-COMMUNITY-AND-INNOVATION.md): 5% of annual net profit after tax, subject to accountant confirmation, with an ambition of 10% when sustainable; every expenditure requires owner approval. Plan an annual impact report under P06.
 
 ## Validation and status
 

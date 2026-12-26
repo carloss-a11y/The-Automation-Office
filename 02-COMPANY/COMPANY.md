@@ -32,4 +32,4 @@ We agree what work we’ll deliver, how to measure results and which decisions s
 
 Across all departments, we design our offer around [services, tools, education and community](../06-SERVICES/README.md). Each service should create opportunities for local people as well as delivering results for clients.
 
-The Automation Office Community Fund will use a share of company profits for training, placements and local charitable initiatives. The percentage remains open. [Existing departments manage the fund](../04-DEPARTMENTS/README.md) under COO oversight. Every expenditure requires explicit owner approval.
+The Automation Office Community Fund targets 5% of annual net profit after tax for training, placements and local charitable initiatives, subject to accountant confirmation of the precise accounting basis and tax treatment; review annually and aim for 10% when sustainable. No profit-based contribution in a loss year. See [P06](../05-PILLARS/P06-COMMUNITY-AND-INNOVATION.md). [Existing departments manage the fund](../04-DEPARTMENTS/README.md) under COO oversight. Every expenditure requires explicit owner approval.

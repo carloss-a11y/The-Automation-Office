@@ -6,11 +6,11 @@ Owner-approved direction — 25 December 2026. Planning only; no implementation 
 
 | Level | Customer receives |
 | --- | --- |
-| AI Employee | One specialist AI agent performing an agreed role. |
-| AI Department | Multiple specialist agents coordinated by an AI manager. |
-| AI Enterprise | Multiple connected AI departments coordinated by an AI COO. |
+| AI Employee | One agreed managed specialist business function, supported by the AI workers needed to deliver it. |
+| AI Department | Agreed departmental functions delivered by coordinated specialists and a manager. |
+| AI Enterprise | Multiple connected business departments and agreed functions coordinated by an AI COO. |
 
-Customers may adopt individual functions or a connected workforce alongside existing employees. Humans retain authority over consequential decisions, approvals and access. Each service must define scope, permissions, human handovers, measures and reporting under the [managed services framework](README.md).
+Customers buy agreed business functions and outcomes, not a fixed number of agents, as defined in [P04](../05-PILLARS/P04-OUTSOURCED-AI-DEPARTMENT.md). Small standalone tailored services are also available. The provisional starting prices and package safeguards are in [the Business Operating System](../09-OPERATIONS/BUSINESS-OPERATING-SYSTEM.md#91-pricing-package-fit-and-usage-control); they are not approved public prices. Customers may adopt individual functions or a connected workforce alongside existing employees. Humans retain authority over consequential decisions, approvals and access. Each service must define scope, permissions, human handovers, measures and reporting under the [managed services framework](README.md).
 
 ## Website positioning
 

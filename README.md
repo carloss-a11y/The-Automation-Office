@@ -6,7 +6,7 @@
 
 ## How we document the business
 
-Keep business documents short and practical across all folders. State our current focus, how we work and what we’ve agreed. Leave open questions clearly marked. Revisit our direction as we learn. Keep governance, security and accountability rules explicit and follow them until an authorised change is agreed.
+Use the [Business Operating System](09-OPERATIONS/BUSINESS-OPERATING-SYSTEM.md) as the connected master operating blueprint and apply the latest explicit owner decisions if older wording conflicts. Keep business documents short and practical across all folders. State our current focus, how we work and what we’ve agreed. Leave open questions clearly marked. Revisit our direction as we learn. Keep governance, security and accountability rules explicit and follow them until an authorised change is agreed.
 
 ## How we make decisions
 

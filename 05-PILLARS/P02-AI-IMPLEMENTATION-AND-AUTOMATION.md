@@ -30,7 +30,7 @@ Use approved service playbooks, customer-specific permissions, human approvals, 
 | Finance & Administration | Calculate costs, savings and profitability. |
 | Client Services | Manage requirements and feedback. |
 | People & Education | Train customer employees where needed. |
-| COO | Coordinate managers and resolve escalations. |
+| COO | Coordinate managers, consolidate escalations and present recommendations to owners for decisions requiring their authority. |
 
 ## Delivery and measurement
 

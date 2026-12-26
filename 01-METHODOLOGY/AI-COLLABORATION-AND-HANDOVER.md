@@ -37,7 +37,7 @@ Automated work ends after Step 4 passes. Hand over the exact revision for indepe
 
 ## Technical disagreements
 
-Record the disagreement, evidence, decision maker and resolution on GitHub using the register or a linked record. The department manager resolves disagreements within the department. Escalate cross-department disputes and matters outside the manager's authority to the COO. Decisions outside delegated authority go to the owner. Hold the disputed work until resolved. A decision cannot waive independent review or authorise rollback on the owner's behalf.
+Record the disagreement, evidence, decision maker and resolution on GitHub using the register or a linked record. The department manager resolves disagreements within the department. Escalate unresolved cross-department disputes, competing priorities and matters outside the manager's authority to the COO. The COO consolidates the evidence and recommends a decision; unresolved conflicts, competing priorities and decisions outside delegated authority go to the owner. Hold the disputed work until resolved. A decision cannot waive independent review or authorise rollback on the owner's behalf.
 
 ## Owner controls and costs
 

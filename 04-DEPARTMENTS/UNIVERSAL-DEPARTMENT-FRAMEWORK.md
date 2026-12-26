@@ -14,7 +14,7 @@ All [eight departments](README.md) follow these rules. Record specialist duties 
 2. The worker records progress, results, evidence and outstanding issues. The manager checks the work against the agreed outcome and returns gaps for correction.
 3. The manager reports results against agreed targets, exceptions, proposed actions and decisions needed to the COO. Use the department’s agreed reporting schedule. Escalate serious risks immediately.
 
-The COO handles unresolved cross-department disputes within delegated authority. When a manager is unavailable, the COO temporarily oversees that department within existing limits.
+For unresolved cross-department disputes or competing priorities, the COO consolidates the managers' evidence and recommends a decision to the owners; owners decide and the COO coordinates the approved outcome. When a manager is unavailable, the COO temporarily oversees that department within existing limits.
 
 ## Approval boundaries
 

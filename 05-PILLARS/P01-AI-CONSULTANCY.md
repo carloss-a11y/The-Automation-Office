@@ -21,7 +21,7 @@ Assess operations, repetitive work, existing software, costs, revenue opportunit
 
 ## Commercial model
 
-Initial consultation and limited preliminary assessment are free. Detailed standalone assessments are paid. Detailed consultancy, workforce blueprint, dashboard and ongoing improvement reviews are included within the agreed managed membership scope. Shadow Mode is separately scoped or included according to package. Exact prices, assessment credits, minimum commitments, usage allowances and development capacity remain open until commercial modelling. Avoid unlimited work or guaranteed savings; track delivery cost and profitability.
+Initial consultation and limited preliminary assessment are free. Detailed standalone assessments are paid. Detailed consultancy, workforce blueprint, dashboard and ongoing improvement reviews are included within the agreed managed membership scope. Shadow Mode is separately scoped or included according to package. Standard agreement and pricing principles are in [the Business Operating System](../09-OPERATIONS/BUSINESS-OPERATING-SYSTEM.md#9-finance-and-commercial-controls). Exact prices, assessment credits, usage allowances and development capacity remain open until commercial validation. Avoid unlimited work or guaranteed savings; track delivery cost and profitability.
 
 ## Responsibilities and operational playbook
 
@@ -34,13 +34,13 @@ Initial consultation and limited preliminary assessment are free. Detailed stand
 | Finance & Administration | Assessment and monthly reviews | Cost, benefit and ROI estimates; actual results where available |
 | Governance & Risk | Before proposed changes and when risks arise | Privacy, compliance, permissions and risk review |
 | Operations & Quality | Ongoing managed delivery reviews | Verified performance and exceptions |
-| COO | Coordinate approved work and resolve escalations | Reviewed plan and owner/customer decisions where required |
+| COO | Coordinate approved work, consolidate escalations and recommend owner decisions | Reviewed plan and owner/customer decisions where required |
 
 Use authorised customer records, approved tools, verified sources and agreed metrics. Escalate material risks immediately through the existing department framework. No spending, external publication or consequential customer changes without applicable approval. Detailed schedules, tool permissions and acceptance thresholds are set in the service agreement and technical planning; monthly customer reporting is the default for managed consultancy.
 
 ## Shared delivery model
 
-Pillars describe capabilities; the service catalogue defines specific deliverables. Customer agreements select services, scope, objectives, budgets and permissions. The platform loads approved service playbooks and assigns tasks through the COO and managers. Reuse roles and playbooks across isolated customer workspaces; enforce data isolation, access, approvals and audit logs in software. Direct instructions become tracked tasks, not permission bypasses. Use controlled workflows and scheduled/event-driven tasks rather than unrestricted agent-to-agent activity. Apply this approach across all pillars; define universal pillar, service and client orchestration frameworks before development.
+Pillars describe capabilities; each customer's approved service agreement defines specific deliverables, scope, objectives, budgets and permissions. The dashboard stores the agreed service record, generates tracked work through approved schedules and triggers, and assigns tasks through the responsible managers and COO coordination. Reuse approved templates and configurations where appropriate; no separate exhaustive catalogue exercise is required before dashboard design. Reuse roles and playbooks across isolated customer workspaces; enforce data isolation, access, approvals and audit logs in software. Direct instructions become tracked tasks, not permission bypasses. Use controlled workflows and scheduled/event-driven tasks rather than unrestricted agent-to-agent activity. Apply this approach across all pillars; define universal pillar, service and client orchestration frameworks before development.
 
 ## Measures and validation
 

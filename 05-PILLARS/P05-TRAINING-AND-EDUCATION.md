@@ -35,7 +35,7 @@ Free introductory resources and community coffee meetings. Illustrative launch p
 
 ## Community and talent
 
-Connect P05 with P06 Community & Innovation and P07 Ventures & Partnerships. Use the Community Fund (profit percentage to be agreed; owner approval for spending) to support schools, colleges, mentoring, supervised projects and career guidance. Offer suitable pathways to supervised work experience, internships or future employment, subject to capacity, safeguarding, fair selection and applicable employment requirements. No promise of employment. Protect children and learner data; use authorised test data and safe environments.
+Connect P05 with P06 Community & Innovation and P07 Ventures & Partnerships. Use the Community Fund (5% of annual net profit after tax, subject to accountant confirmation; ambition 10% when sustainable; owner approval for every payment under [P06](P06-COMMUNITY-AND-INNOVATION.md)) to support schools, colleges, mentoring, supervised projects and career guidance. Offer suitable pathways to supervised work experience, internships or future employment, subject to capacity, safeguarding, fair selection and applicable employment requirements. No promise of employment. Protect children and learner data; use authorised test data and safe environments.
 
 ## Responsibilities and measures
 
