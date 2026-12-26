@@ -20,4 +20,4 @@ Connect the offer to [AI Shadow Mode](../05-PILLARS/P08-AI-SHADOW-MODE.md), subj
 
 ## Delivery direction
 
-Proposed sequence: finalise business foundations, define internal agent architecture, build and validate the internal management platform, then use the workforce to help deliver our website under human oversight. The detailed architecture, implementation scope, pricing and launch readiness remain to be approved. Agents are role-specific software workers, not necessarily separate underlying models or continuously running chats.
+Proposed sequence: finalise business foundations, define internal agent architecture, build and validate the internal management platform, then use the workforce to help deliver our website under human oversight. The [AI Workforce Architecture](../08-AI-WORKFORCE/AI-WORKFORCE-ARCHITECTURE.md) records the proposed technical design. Final architecture, implementation scope, pricing and launch readiness remain to be approved. Agents are role-specific software workers, not necessarily separate underlying models or continuously running chats.

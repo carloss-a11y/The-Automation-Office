@@ -26,7 +26,7 @@ flowchart BT
 
 ## AI profiles and handovers
 
-Each AI has a profile with a unique name and permanent ID, department, job description, reporting line and permissions. [08-AI-WORKFORCE](../08-AI-WORKFORCE/) will define how to record provider, model, status, training, retained knowledge and performance history.
+Each AI has a profile with a unique name and permanent ID, department, job description, reporting line and permissions. [AI Workforce Architecture](../08-AI-WORKFORCE/AI-WORKFORCE-ARCHITECTURE.md) describes the proposed technical identity, provider/model configuration, status, training, retained knowledge and performance history, including individual chat and the shared execution engine. It remains a design candidate pending independent review and owner approval.
 
 A replacement receives a new ID and takes over the role, relevant knowledge and outstanding tasks. Archive the previous profile so past actions remain attributable to the original AI.
 
