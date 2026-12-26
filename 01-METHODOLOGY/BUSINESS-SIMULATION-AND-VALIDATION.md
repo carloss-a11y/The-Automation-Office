@@ -105,3 +105,24 @@ Gap 2 closed as a duplicate business-planning requirement, not a separate pre-bu
 ### Gap 8 document consistency review — 26 December 2026
 
 Reviewed the 34 Markdown documents at the starting repository revision. Aligned the older COO, organisation, universal department and collaboration authority wording with the master blueprint; aligned Community Fund wording in the company, Finance, P03 and P05 with P06; aligned the workforce offer with managed functions rather than agent counts; clarified departmental enquiry handling, governance oversight, customer-specific service records, support/contract/commercial policy references and internally led validation. Known conflicting descriptions have been corrected; this is a documentation consistency review, not independent operational validation. Gap 1 pricing policy agreed (costs/allowances to validate), Gap 2 duplicate closed, Gap 3 owner-controlled unassigned queue, Gap 4 prioritised approval capacity, Gap 5 oversight view, Gap 6 tailored support, Gap 7 flexible contracts. See the current Business Operating System. Prior observations above remain historical evidence rather than current unresolved policy statements. Gate A and Gate B remain outstanding; no implementation authority or verified profitability is implied.
+
+### Post-alignment recheck — 26 December 2026
+
+Re-read all 34 Markdown documents at commit `dc482b4319628909ae6da6bbc55b38a5506cc959`. Checked previously identified conflicting authority, fund, agent-count and routing wording in active requirements (historical scenario findings excluded from stale-wording scan); no recurrence found. All 124 checked relative Markdown links and referenced headings resolve against the repository tree. This is a document consistency check, not an independent implementation review.
+
+Re-traced scenarios 01–36 against the updated decisions. Existing business-policy routes are now defined for all 36; 16 have explicit policy-level paths and 20 still need service-specific terms, cost/volume, governance, human capacity or implementation evidence as appropriate. The latter are planned validation work, not 20 new standalone business decisions. Added eight scenarios:
+
+| ID | Scenario | Recheck outcome |
+| --- | --- | --- |
+| 37 | New standard customer accepted proposal but not paid | New policy gap — payment timing before activation |
+| 38 | Monthly membership payment fails with essential service active | New policy gap — overdue handling |
+| 39 | Customer prepaid and requests refund/cancellation before or after setup | New policy gap — cancellation/refund handling and transparent terms |
+| 40 | Large bespoke project requires significant cash outlay | New policy gap — deposit/milestone terms before committing resources |
+| 41 | Unsuitable or unvalidated request | Policy path — defer or refuse, recommend alternative |
+| 42 | Owner unavailable during a serious incident | Policy path — alert, pause affected work, no automatic restart |
+| 43 | Recurring usage surge beyond agreed allowance | Policy path — warning, agreed fallback, approval for changes |
+| 44 | Public AI unavailable and routing unclear | Policy path — plain enquiry form, owner allocation queue |
+
+These four new payment-related cases expose one remaining business-policy question: payment timing (one-off, rolling monthly and bespoke milestones), failed/overdue payment treatment including safe continuity, and fair cancellation/refund handling. Finance owns payment reconciliation and the existing owner approval rules apply. Proposed for owner discussion: upfront standard one-off and monthly payments; individually agreed deposits/milestones for larger work; clear notification and reasonable opportunity to resolve nonpayment; no surprise charges or abrupt interruption of essential services; human review of disputed payments and refunds. No payment policy or legal terms are approved by this recheck. Do not infer payment authorisation from customer acceptance or assume revenue is collected.
+
+Remaining planned work: actual supplier and human delivery cost/capacity validation and final package allowances/prices; architecture for dashboard, AI roles, integrations, storage and permissions; service-specific scope/acceptance and contract wording; independent validation and both delivery gates. Detailed website form/UX remains deferred. No code or external workflows executed. No claim of live operation, final financial viability, Gate A/B sign-off or implementation readiness.
